@@ -1,0 +1,12 @@
+{
+    "name": "Safal",
+    "age": 22,
+    "Subjects": [
+        "Python",
+        "Statistics"
+    ],
+    "passed": true,
+    "subjects": [
+        "Data Mining"
+    ]
+}
